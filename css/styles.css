@@ -1,0 +1,43 @@
+/* CSS Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Global Styles */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Layout & Typography */
+body {
+    font-family: "Google Sans", sans-serif;
+    background-color: #e0e7ff;
+    line-height: 1.6;
+    color: #333;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    max-width: 400px;
+}
+
+.card-body {
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+p {
+    margin-bottom: 16px;
+    color: #666;
+}
