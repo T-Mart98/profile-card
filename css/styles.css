@@ -20,6 +20,13 @@ body {
     padding: 20px;
 }
 
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
 .card {
     background-color: white;
     border-radius: 12px;
@@ -40,4 +47,18 @@ h1 {
 p {
     margin-bottom: 16px;
     color: #666;
+}
+
+a.btn {
+    text-decoration: none;
+    background-color: #ffae00;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    transform: opacity 0.8s;
+}
+
+a.btn:hover {
+    opacity: 0.5;
 }
